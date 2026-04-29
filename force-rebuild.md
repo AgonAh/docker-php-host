@@ -1,0 +1,1 @@
+docker rm dev-redis --force && docker rm dev-php82 --force && docker rm dev-php80 --force && docker rm dev-php74 --force && docker rm dev-mysql --force && docker rm dev-phpmyadmin --force && docker rm dev-nginx --force && docker compose up -d
